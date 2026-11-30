@@ -1,0 +1,4 @@
+python scripts/train_test_accuracy.py --data dataset --out results/train_test_accuracy
+Decoder {"baseline_train": 0.27125, "baseline_test": 0.2785, "Template": {"train": 0.274125, "test": 0.2615}, "MLP B": {"train": 0.300125, "test": 0.253}, "MLP D": {"train": 0.2775, "test": 0.28}}
+CBD sampler {"baseline_train": 0.2755, "baseline_test": 0.2705, "Template": {"train": 0.281625, "test": 0.2725}, "MLP B": {"train": 0.378375, "test": 0.258}, "MLP D": {"train": 0.301125, "test": 0.2595}}
+Comparison {"baseline_train": 0.271625, "baseline_test": 0.2685, "Template": {"train": 0.273, "test": 0.2545}, "MLP B": {"train": 0.32825, "test": 0.2515}, "MLP D": {"train": 0.303375, "test": 0.257}}

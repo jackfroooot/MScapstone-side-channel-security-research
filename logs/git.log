@@ -1,0 +1,371 @@
+(jupyter) C:\Users\jain_\Documents\Master backup San 19dec25\Learning\MS_year2\QM640 Data Analytics Capstone\run_dir>git init
+Initialized empty Git repository in C:/Users/jain_/Documents/Master backup San 19dec25/Learning/MS_year2/QM640 Data Analytics Capstone/run_dir/.git/
+
+(jupyter) C:\Users\jain_\Documents\Master backup San 19dec25\Learning\MS_year2\QM640 Data Analytics Capstone\run_dir>git remote add origin https://github.com/jackfroooot/MScapstone-side-channel-security-research.git
+
+(jupyter) C:\Users\jain_\Documents\Master backup San 19dec25\Learning\MS_year2\QM640 Data Analytics Capstone\run_dir>
+(jupyter) C:\Users\jain_\Documents\Master backup San 19dec25\Learning\MS_year2\QM640 Data Analytics Capstone\run_dir>git fetch origin
+remote: Enumerating objects: 3, done.
+remote: Counting objects: 100% (3/3), done.
+remote: Compressing objects: 100% (2/2), done.
+remote: Total 3 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+Unpacking objects: 100% (3/3), 916 bytes | 50.00 KiB/s, done.
+From https://github.com/jackfroooot/MScapstone-side-channel-security-research
+ * [new branch]      main       -> origin/main
+
+(jupyter) C:\Users\jain_\Documents\Master backup San 19dec25\Learning\MS_year2\QM640 Data Analytics Capstone\run_dir>git reset origin/main
+Unstaged changes after reset:
+M       README.md
+
+(jupyter) C:\Users\jain_\Documents\Master backup San 19dec25\Learning\MS_year2\QM640 Data Analytics Capstone\run_dir>git add -A
+warning: in the working copy of 'README.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of '.gitignore', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'dataset/README.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'requirements.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'results/FINDINGS_16Nov2026.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'results/legacy_first_pipeline/README.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'run.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'scripts/build_final_deck.py', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'scripts/check_secret_byte.py', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'scripts/inspect_mlkem_h5.py', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'scripts/label_explorer.py', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'scripts/large_files_tvla_trajectory.py', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'scripts/legacy/sca_attacks.py', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'scripts/make_concept_figures.py', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'scripts/make_experiment_figures.py', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'scripts/make_slide_figures.py', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'scripts/mlp_sweep.py', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'scripts/profiled_eval.py', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'scripts/sample_size_experiment.py', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'scripts/sca_inspect_eda.py', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'scripts/tvla_orders.py', LF will be replaced by CRLF the next time Git touches it
+
+(jupyter) C:\Users\jain_\Documents\Master backup San 19dec25\Learning\MS_year2\QM640 Data Analytics Capstone\run_dir>git status
+On branch master
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+        new file:   .gitignore
+        modified:   README.md
+        new file:   dataset/README.md
+        new file:   logs/label_explorer.log
+        new file:   logs/mlp_sweep.log
+        new file:   logs/profiled_eval.log
+        new file:   logs/sample_size_experiment.log
+        new file:   logs/tvla_orders.log
+        new file:   requirements.txt
+        new file:   results/FINDINGS_16Nov2026.md
+        new file:   results/cbd_unprot/eda_summary.json
+        new file:   results/cbd_unprot/fig_energy_drift.png
+        new file:   results/cbd_unprot/fig_mean_traces.png
+        new file:   results/cbd_unprot/fig_tvla_preview.png
+        new file:   results/cbd_unprot/qc_summary.csv
+        new file:   results/cbd_unprot/structure.txt
+        new file:   results/cbd_unprot/tvla_flagged_samples.csv
+        new file:   results/cbd_unprot/tvla_t.csv
+        new file:   results/cmp_unprot/eda_summary.json
+        new file:   results/cmp_unprot/fig_energy_drift.png
+        new file:   results/cmp_unprot/fig_mean_traces.png
+        new file:   results/cmp_unprot/fig_tvla_preview.png
+        new file:   results/cmp_unprot/qc_summary.csv
+        new file:   results/cmp_unprot/structure.txt
+        new file:   results/cmp_unprot/tvla_flagged_samples.csv
+        new file:   results/cmp_unprot/tvla_t.csv
+        new file:   results/decoder_masked/structure.txt
+        new file:   results/decoder_unprot/eda_summary.json
+        new file:   results/decoder_unprot/fig_energy_drift.png
+        new file:   results/decoder_unprot/fig_mean_traces.png
+        new file:   results/decoder_unprot/fig_tvla_preview.png
+        new file:   results/decoder_unprot/qc_summary.csv
+        new file:   results/decoder_unprot/structure.txt
+        new file:   results/decoder_unprot/tvla_flagged_samples.csv
+        new file:   results/decoder_unprot/tvla_t.csv
+        new file:   results/eval_cbd_unprot/profiled_eval_summary.json
+        new file:   results/eval_cmp_unprot/profiled_eval_summary.json
+        new file:   results/eval_decoder_unprot/profiled_eval_summary.json
+        new file:   results/eval_full_unprot_b767/profiled_eval_summary.json
+        new file:   results/figures/data_snippets.json
+        new file:   results/figures/fig_data_trace.png
+        new file:   results/figures/fig_flow_masked.png
+        new file:   results/figures/fig_flow_unprotected.png
+        new file:   results/figures/fig_mlp_learning_curve.png
+        new file:   results/figures/fig_mlp_sweep.png
+        new file:   results/figures/fig_mlp_sweep_dots.png
+        new file:   results/figures/fig_negative_control_cbd.png
+        new file:   results/figures/fig_rq1_unprotected_leakage.png
+        new file:   results/figures/fig_rq2_perceived_information.png
+        new file:   results/figures/fig_rq4_leakage_map_comparison.png
+        new file:   results/figures/fig_rq4_unprot_vs_masked.png
+        new file:   results/figures/fig_sample_size_experiment.png
+        new file:   results/figures/fig_second_order_explained.png
+        new file:   results/figures/fig_template_explained.png
+        new file:   results/figures/fig_tvla_explained.png
+        new file:   results/figures/fig_tvla_vs_cpa.png
+        new file:   results/legacy_first_pipeline/README.md
+        new file:   results/legacy_first_pipeline/cbd_attack/attack_summary.json
+        new file:   results/legacy_first_pipeline/cbd_attack/curve_CNN.png
+        new file:   results/legacy_first_pipeline/cbd_attack/curve_MLP_PyTorch.png
+        new file:   results/legacy_first_pipeline/cbd_attack/curve_MLP_sklearn.png
+        new file:   results/legacy_first_pipeline/cbd_attack/curve_Template.png
+        new file:   results/legacy_first_pipeline/cbd_masked_attack/attack_summary.json
+        new file:   results/legacy_first_pipeline/cbd_masked_attack/curve_CNN.png
+        new file:   results/legacy_first_pipeline/cbd_masked_attack/curve_MLP_PyTorch.png
+        new file:   results/legacy_first_pipeline/cbd_masked_attack/curve_MLP_sklearn.png
+        new file:   results/legacy_first_pipeline/cbd_masked_attack/curve_Template.png
+        new file:   results/legacy_first_pipeline/comparison_attack/attack_summary.json
+        new file:   results/legacy_first_pipeline/comparison_attack/curve_CNN.png
+        new file:   results/legacy_first_pipeline/comparison_attack/curve_MLP_PyTorch.png
+        new file:   results/legacy_first_pipeline/comparison_attack/curve_MLP_sklearn.png
+        new file:   results/legacy_first_pipeline/comparison_attack/curve_Template.png
+        new file:   results/legacy_first_pipeline/decoder_attack/attack_summary.json
+        new file:   results/legacy_first_pipeline/decoder_attack/curve_CNN.png
+        new file:   results/legacy_first_pipeline/decoder_attack/curve_MLP_PyTorch.png
+        new file:   results/legacy_first_pipeline/decoder_attack/curve_MLP_sklearn.png
+        new file:   results/legacy_first_pipeline/decoder_attack/curve_Template.png
+        new file:   results/legacy_first_pipeline/full_attack_b767/attack_summary.json
+        new file:   results/legacy_first_pipeline/full_attack_b767/curve_CNN.png
+        new file:   results/legacy_first_pipeline/full_attack_b767/curve_CPA.png
+        new file:   results/legacy_first_pipeline/full_attack_b767/curve_MLP_PyTorch.png
+        new file:   results/legacy_first_pipeline/full_attack_b767/curve_MLP_sklearn.png
+        new file:   results/legacy_first_pipeline/full_attack_b767/curve_Template.png
+        new file:   results/legacy_first_pipeline/kem_512_masked_attack/attack_summary.json
+        new file:   results/legacy_first_pipeline/kem_512_masked_attack/curve_CNN.png
+        new file:   results/legacy_first_pipeline/kem_512_masked_attack/curve_CPA.png
+        new file:   results/legacy_first_pipeline/kem_512_masked_attack/curve_MLP_PyTorch.png
+        new file:   results/legacy_first_pipeline/kem_512_masked_attack/curve_MLP_sklearn.png
+        new file:   results/legacy_first_pipeline/kem_512_masked_attack/curve_Template.png
+        new file:   results/legacy_first_pipeline/kem_512_masked_attack_b767/attack_summary.json
+        new file:   results/legacy_first_pipeline/kem_512_masked_attack_b767/curve_CNN.png
+        new file:   results/legacy_first_pipeline/kem_512_masked_attack_b767/curve_CPA.png
+        new file:   results/legacy_first_pipeline/kem_512_masked_attack_b767/curve_MLP_PyTorch.png
+        new file:   results/legacy_first_pipeline/kem_512_masked_attack_b767/curve_MLP_sklearn.png
+        new file:   results/legacy_first_pipeline/kem_512_masked_attack_b767/curve_Template.png
+        new file:   results/legacy_first_pipeline/sec_decoder_masked_attack/attack_summary.json
+        new file:   results/legacy_first_pipeline/sec_decoder_masked_attack/curve_CNN.png
+        new file:   results/legacy_first_pipeline/sec_decoder_masked_attack/curve_MLP_PyTorch.png
+        new file:   results/legacy_first_pipeline/sec_decoder_masked_attack/curve_MLP_sklearn.png
+        new file:   results/legacy_first_pipeline/sec_decoder_masked_attack/curve_Template.png
+        new file:   results/legacy_first_pipeline/sec_decompressed_comparison_masked_attack/curve_Template.png
+        new file:   results/legacy_first_pipeline/sec_decompressed_comparison_masked_attack_b12/attack_summary.json
+        new file:   results/legacy_first_pipeline/sec_decompressed_comparison_masked_attack_b12/curve_CNN.png
+        new file:   results/legacy_first_pipeline/sec_decompressed_comparison_masked_attack_b12/curve_MLP_PyTorch.png
+        new file:   results/legacy_first_pipeline/sec_decompressed_comparison_masked_attack_b12/curve_MLP_sklearn.png
+        new file:   results/legacy_first_pipeline/sec_decompressed_comparison_masked_attack_b12/curve_Template.png
+        new file:   results/mlp_sweep/mlp_sweep_summary.json
+        new file:   results/mlp_sweep_full/mlp_sweep_summary.json
+        new file:   results/out_ml-kem-512_unprotected/ml-kem-512_unprotected_overview.png
+        new file:   results/out_ml-kem-512_unprotected/summary.json
+        new file:   results/out_ml-kem-512_unprotected/summary.txt
+        new file:   results/sample_size/sample_size_summary.json
+        new file:   results/tvla_cbd_masked/tvla_orders.png
+        new file:   results/tvla_cbd_masked/tvla_orders_summary.json
+        new file:   results/tvla_cbd_masked/tvla_orders_t.npz
+        new file:   results/tvla_cbd_unprot/tvla_orders.png
+        new file:   results/tvla_cbd_unprot/tvla_orders_summary.json
+        new file:   results/tvla_cbd_unprot/tvla_orders_t.npz
+        new file:   results/tvla_cmp_masked/tvla_orders.png
+        new file:   results/tvla_cmp_masked/tvla_orders_summary.json
+        new file:   results/tvla_cmp_masked/tvla_orders_t.npz
+        new file:   results/tvla_cmp_unprot/tvla_orders.png
+        new file:   results/tvla_cmp_unprot/tvla_orders_summary.json
+        new file:   results/tvla_cmp_unprot/tvla_orders_t.npz
+        new file:   results/tvla_decoder_masked/tvla_orders.png
+        new file:   results/tvla_decoder_masked/tvla_orders_summary.json
+        new file:   results/tvla_decoder_masked/tvla_orders_t.npz
+        new file:   results/tvla_decoder_unprot/tvla_orders.png
+        new file:   results/tvla_decoder_unprot/tvla_orders_summary.json
+        new file:   results/tvla_decoder_unprot/tvla_orders_t.npz
+        new file:   results/tvla_full_masked/tvla_orders.png
+        new file:   results/tvla_full_masked/tvla_orders_summary.json
+        new file:   results/tvla_full_masked/tvla_orders_t.npz
+        new file:   results/tvla_full_unprot/tvla_orders.png
+        new file:   results/tvla_full_unprot/tvla_orders_summary.json
+        new file:   results/tvla_full_unprot/tvla_orders_t.npz
+        new file:   run.txt
+        new file:   scripts/build_final_deck.py
+        new file:   scripts/check_secret_byte.py
+        new file:   scripts/inspect_mlkem_h5.py
+        new file:   scripts/label_explorer.py
+        new file:   scripts/large_files_tvla_trajectory.py
+        new file:   scripts/legacy/sca_attacks.py
+        new file:   scripts/make_concept_figures.py
+        new file:   scripts/make_experiment_figures.py
+        new file:   scripts/make_slide_figures.py
+        new file:   scripts/mlp_sweep.py
+        new file:   scripts/profiled_eval.py
+        new file:   scripts/sample_size_experiment.py
+        new file:   scripts/sca_inspect_eda.py
+        new file:   scripts/tvla_orders.py
+
+
+(jupyter) C:\Users\jain_\Documents\Master backup San 19dec25\Learning\MS_year2\QM640 Data Analytics Capstone\run_dir>git commit -m "Capstone analysis: TVLA, profiled attacks, sample-size and MLP experiments"
+[master 799946e] Capstone analysis: TVLA, profiled attacks, sample-size and MLP experiments
+ 151 files changed, 23593 insertions(+), 2 deletions(-)
+ create mode 100644 .gitignore
+ create mode 100644 dataset/README.md
+ create mode 100644 logs/label_explorer.log
+ create mode 100644 logs/mlp_sweep.log
+ create mode 100644 logs/profiled_eval.log
+ create mode 100644 logs/sample_size_experiment.log
+ create mode 100644 logs/tvla_orders.log
+ create mode 100644 requirements.txt
+ create mode 100644 results/FINDINGS_16Nov2026.md
+ create mode 100644 results/cbd_unprot/eda_summary.json
+ create mode 100644 results/cbd_unprot/fig_energy_drift.png
+ create mode 100644 results/cbd_unprot/fig_mean_traces.png
+ create mode 100644 results/cbd_unprot/fig_tvla_preview.png
+ create mode 100644 results/cbd_unprot/qc_summary.csv
+ create mode 100644 results/cbd_unprot/structure.txt
+ create mode 100644 results/cbd_unprot/tvla_flagged_samples.csv
+ create mode 100644 results/cbd_unprot/tvla_t.csv
+ create mode 100644 results/cmp_unprot/eda_summary.json
+ create mode 100644 results/cmp_unprot/fig_energy_drift.png
+ create mode 100644 results/cmp_unprot/fig_mean_traces.png
+ create mode 100644 results/cmp_unprot/fig_tvla_preview.png
+ create mode 100644 results/cmp_unprot/qc_summary.csv
+ create mode 100644 results/cmp_unprot/structure.txt
+ create mode 100644 results/cmp_unprot/tvla_flagged_samples.csv
+ create mode 100644 results/cmp_unprot/tvla_t.csv
+ create mode 100644 results/decoder_masked/structure.txt
+ create mode 100644 results/decoder_unprot/eda_summary.json
+ create mode 100644 results/decoder_unprot/fig_energy_drift.png
+ create mode 100644 results/decoder_unprot/fig_mean_traces.png
+ create mode 100644 results/decoder_unprot/fig_tvla_preview.png
+ create mode 100644 results/decoder_unprot/qc_summary.csv
+ create mode 100644 results/decoder_unprot/structure.txt
+ create mode 100644 results/decoder_unprot/tvla_flagged_samples.csv
+ create mode 100644 results/decoder_unprot/tvla_t.csv
+ create mode 100644 results/eval_cbd_unprot/profiled_eval_summary.json
+ create mode 100644 results/eval_cmp_unprot/profiled_eval_summary.json
+ create mode 100644 results/eval_decoder_unprot/profiled_eval_summary.json
+ create mode 100644 results/eval_full_unprot_b767/profiled_eval_summary.json
+ create mode 100644 results/figures/data_snippets.json
+ create mode 100644 results/figures/fig_data_trace.png
+ create mode 100644 results/figures/fig_flow_masked.png
+ create mode 100644 results/figures/fig_flow_unprotected.png
+ create mode 100644 results/figures/fig_mlp_learning_curve.png
+ create mode 100644 results/figures/fig_mlp_sweep.png
+ create mode 100644 results/figures/fig_mlp_sweep_dots.png
+ create mode 100644 results/figures/fig_negative_control_cbd.png
+ create mode 100644 results/figures/fig_rq1_unprotected_leakage.png
+ create mode 100644 results/figures/fig_rq2_perceived_information.png
+ create mode 100644 results/figures/fig_rq4_leakage_map_comparison.png
+ create mode 100644 results/figures/fig_rq4_unprot_vs_masked.png
+ create mode 100644 results/figures/fig_sample_size_experiment.png
+ create mode 100644 results/figures/fig_second_order_explained.png
+ create mode 100644 results/figures/fig_template_explained.png
+ create mode 100644 results/figures/fig_tvla_explained.png
+ create mode 100644 results/figures/fig_tvla_vs_cpa.png
+ create mode 100644 results/legacy_first_pipeline/README.md
+ create mode 100644 results/legacy_first_pipeline/cbd_attack/attack_summary.json
+ create mode 100644 results/legacy_first_pipeline/cbd_attack/curve_CNN.png
+ create mode 100644 results/legacy_first_pipeline/cbd_attack/curve_MLP_PyTorch.png
+ create mode 100644 results/legacy_first_pipeline/cbd_attack/curve_MLP_sklearn.png
+ create mode 100644 results/legacy_first_pipeline/cbd_attack/curve_Template.png
+ create mode 100644 results/legacy_first_pipeline/cbd_masked_attack/attack_summary.json
+ create mode 100644 results/legacy_first_pipeline/cbd_masked_attack/curve_CNN.png
+ create mode 100644 results/legacy_first_pipeline/cbd_masked_attack/curve_MLP_PyTorch.png
+ create mode 100644 results/legacy_first_pipeline/cbd_masked_attack/curve_MLP_sklearn.png
+ create mode 100644 results/legacy_first_pipeline/cbd_masked_attack/curve_Template.png
+ create mode 100644 results/legacy_first_pipeline/comparison_attack/attack_summary.json
+ create mode 100644 results/legacy_first_pipeline/comparison_attack/curve_CNN.png
+ create mode 100644 results/legacy_first_pipeline/comparison_attack/curve_MLP_PyTorch.png
+ create mode 100644 results/legacy_first_pipeline/comparison_attack/curve_MLP_sklearn.png
+ create mode 100644 results/legacy_first_pipeline/comparison_attack/curve_Template.png
+ create mode 100644 results/legacy_first_pipeline/decoder_attack/attack_summary.json
+ create mode 100644 results/legacy_first_pipeline/decoder_attack/curve_CNN.png
+ create mode 100644 results/legacy_first_pipeline/decoder_attack/curve_MLP_PyTorch.png
+ create mode 100644 results/legacy_first_pipeline/decoder_attack/curve_MLP_sklearn.png
+ create mode 100644 results/legacy_first_pipeline/decoder_attack/curve_Template.png
+ create mode 100644 results/legacy_first_pipeline/full_attack_b767/attack_summary.json
+ create mode 100644 results/legacy_first_pipeline/full_attack_b767/curve_CNN.png
+ create mode 100644 results/legacy_first_pipeline/full_attack_b767/curve_CPA.png
+ create mode 100644 results/legacy_first_pipeline/full_attack_b767/curve_MLP_PyTorch.png
+ create mode 100644 results/legacy_first_pipeline/full_attack_b767/curve_MLP_sklearn.png
+ create mode 100644 results/legacy_first_pipeline/full_attack_b767/curve_Template.png
+ create mode 100644 results/legacy_first_pipeline/kem_512_masked_attack/attack_summary.json
+ create mode 100644 results/legacy_first_pipeline/kem_512_masked_attack/curve_CNN.png
+ create mode 100644 results/legacy_first_pipeline/kem_512_masked_attack/curve_CPA.png
+ create mode 100644 results/legacy_first_pipeline/kem_512_masked_attack/curve_MLP_PyTorch.png
+ create mode 100644 results/legacy_first_pipeline/kem_512_masked_attack/curve_MLP_sklearn.png
+ create mode 100644 results/legacy_first_pipeline/kem_512_masked_attack/curve_Template.png
+ create mode 100644 results/legacy_first_pipeline/kem_512_masked_attack_b767/attack_summary.json
+ create mode 100644 results/legacy_first_pipeline/kem_512_masked_attack_b767/curve_CNN.png
+ create mode 100644 results/legacy_first_pipeline/kem_512_masked_attack_b767/curve_CPA.png
+ create mode 100644 results/legacy_first_pipeline/kem_512_masked_attack_b767/curve_MLP_PyTorch.png
+ create mode 100644 results/legacy_first_pipeline/kem_512_masked_attack_b767/curve_MLP_sklearn.png
+ create mode 100644 results/legacy_first_pipeline/kem_512_masked_attack_b767/curve_Template.png
+ create mode 100644 results/legacy_first_pipeline/sec_decoder_masked_attack/attack_summary.json
+ create mode 100644 results/legacy_first_pipeline/sec_decoder_masked_attack/curve_CNN.png
+ create mode 100644 results/legacy_first_pipeline/sec_decoder_masked_attack/curve_MLP_PyTorch.png
+ create mode 100644 results/legacy_first_pipeline/sec_decoder_masked_attack/curve_MLP_sklearn.png
+ create mode 100644 results/legacy_first_pipeline/sec_decoder_masked_attack/curve_Template.png
+ create mode 100644 results/legacy_first_pipeline/sec_decompressed_comparison_masked_attack/curve_Template.png
+ create mode 100644 results/legacy_first_pipeline/sec_decompressed_comparison_masked_attack_b12/attack_summary.json
+ create mode 100644 results/legacy_first_pipeline/sec_decompressed_comparison_masked_attack_b12/curve_CNN.png
+ create mode 100644 results/legacy_first_pipeline/sec_decompressed_comparison_masked_attack_b12/curve_MLP_PyTorch.png
+ create mode 100644 results/legacy_first_pipeline/sec_decompressed_comparison_masked_attack_b12/curve_MLP_sklearn.png
+ create mode 100644 results/legacy_first_pipeline/sec_decompressed_comparison_masked_attack_b12/curve_Template.png
+ create mode 100644 results/mlp_sweep/mlp_sweep_summary.json
+ create mode 100644 results/mlp_sweep_full/mlp_sweep_summary.json
+ create mode 100644 results/out_ml-kem-512_unprotected/ml-kem-512_unprotected_overview.png
+ create mode 100644 results/out_ml-kem-512_unprotected/summary.json
+ create mode 100644 results/out_ml-kem-512_unprotected/summary.txt
+ create mode 100644 results/sample_size/sample_size_summary.json
+ create mode 100644 results/tvla_cbd_masked/tvla_orders.png
+ create mode 100644 results/tvla_cbd_masked/tvla_orders_summary.json
+ create mode 100644 results/tvla_cbd_masked/tvla_orders_t.npz
+ create mode 100644 results/tvla_cbd_unprot/tvla_orders.png
+ create mode 100644 results/tvla_cbd_unprot/tvla_orders_summary.json
+ create mode 100644 results/tvla_cbd_unprot/tvla_orders_t.npz
+ create mode 100644 results/tvla_cmp_masked/tvla_orders.png
+ create mode 100644 results/tvla_cmp_masked/tvla_orders_summary.json
+ create mode 100644 results/tvla_cmp_masked/tvla_orders_t.npz
+ create mode 100644 results/tvla_cmp_unprot/tvla_orders.png
+ create mode 100644 results/tvla_cmp_unprot/tvla_orders_summary.json
+ create mode 100644 results/tvla_cmp_unprot/tvla_orders_t.npz
+ create mode 100644 results/tvla_decoder_masked/tvla_orders.png
+ create mode 100644 results/tvla_decoder_masked/tvla_orders_summary.json
+ create mode 100644 results/tvla_decoder_masked/tvla_orders_t.npz
+ create mode 100644 results/tvla_decoder_unprot/tvla_orders.png
+ create mode 100644 results/tvla_decoder_unprot/tvla_orders_summary.json
+ create mode 100644 results/tvla_decoder_unprot/tvla_orders_t.npz
+ create mode 100644 results/tvla_full_masked/tvla_orders.png
+ create mode 100644 results/tvla_full_masked/tvla_orders_summary.json
+ create mode 100644 results/tvla_full_masked/tvla_orders_t.npz
+ create mode 100644 results/tvla_full_unprot/tvla_orders.png
+ create mode 100644 results/tvla_full_unprot/tvla_orders_summary.json
+ create mode 100644 results/tvla_full_unprot/tvla_orders_t.npz
+ create mode 100644 run.txt
+ create mode 100644 scripts/build_final_deck.py
+ create mode 100644 scripts/check_secret_byte.py
+ create mode 100644 scripts/inspect_mlkem_h5.py
+ create mode 100644 scripts/label_explorer.py
+ create mode 100644 scripts/large_files_tvla_trajectory.py
+ create mode 100644 scripts/legacy/sca_attacks.py
+ create mode 100644 scripts/make_concept_figures.py
+ create mode 100644 scripts/make_experiment_figures.py
+ create mode 100644 scripts/make_slide_figures.py
+ create mode 100644 scripts/mlp_sweep.py
+ create mode 100644 scripts/profiled_eval.py
+ create mode 100644 scripts/sample_size_experiment.py
+ create mode 100644 scripts/sca_inspect_eda.py
+ create mode 100644 scripts/tvla_orders.py
+
+
+(jupyter) C:\Users\jain_\Documents\Master backup San 19dec25\Learning\MS_year2\QM640 Data Analytics Capstone\run_dir>git config --global credential.helper manager
+
+(jupyter) C:\Users\jain_\Documents\Master backup San 19dec25\Learning\MS_year2\QM640 Data Analytics Capstone\run_dir>cmdkey /delete:git:https://github.com
+CMDKEY: Element not found.
+
+(jupyter) C:\Users\jain_\Documents\Master backup San 19dec25\Learning\MS_year2\QM640 Data Analytics Capstone\run_dir>"C:\Program Files\Git\cmd\git.exe" push -u origin main
+info: please complete authentication in your browser...
+Enumerating objects: 189, done.
+Counting objects: 100% (189/189), done.
+Delta compression using up to 8 threads
+Compressing objects: 100% (183/183), done.
+Writing objects: 100% (187/187), 12.86 MiB | 2.00 MiB/s, done.
+Total 187 (delta 26), reused 0 (delta 0), pack-reused 0 (from 0)
+remote: Resolving deltas: 100% (26/26), done.
+To https://github.com/jackfroooot/MScapstone-side-channel-security-research.git
+   e20444d..799946e  main -> main
+branch 'main' set up to track 'origin/main'.
