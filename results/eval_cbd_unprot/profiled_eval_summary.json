@@ -1,0 +1,119 @@
+{
+  "file": "sec_sample_cbd_unprotected.h5",
+  "target_byte": 0,
+  "n_random": 10000,
+  "n_test": 2000,
+  "n_fixed": 10000,
+  "label_entropy_bits": 2.5290133465306006,
+  "poi": [
+    201,
+    543,
+    273,
+    241,
+    236,
+    18,
+    499,
+    235,
+    2,
+    115,
+    208,
+    155,
+    227,
+    420,
+    180,
+    132,
+    193,
+    495,
+    333,
+    229,
+    218,
+    505,
+    394,
+    41,
+    530,
+    252,
+    475,
+    128,
+    390,
+    138,
+    198,
+    225,
+    347,
+    552,
+    183,
+    501,
+    125,
+    322,
+    262,
+    414
+  ],
+  "n_poi_second_order": 20,
+  "max_snr_first_order": 0.04387771381708533,
+  "max_snr_second_order": 0.06031164713130071,
+  "models": [
+    {
+      "model": "Template (pooled covariance, LDA)",
+      "n_test": 2000,
+      "accuracy": 0.2725,
+      "accuracy_ci95": [
+        0.25343622619974826,
+        0.2924360623084852
+      ],
+      "majority_baseline": 0.2705,
+      "p_accuracy_above_baseline": 0.4286143897919278,
+      "balanced_accuracy": 0.11508583544308155,
+      "perceived_information_bits": -0.09198357022923115,
+      "pi_ci95": [
+        -0.15417973260299295,
+        -0.03423163256129426
+      ],
+      "fit_seconds": 1.8
+    },
+    {
+      "model": "MLP (128-64)",
+      "n_test": 2000,
+      "accuracy": 0.2595,
+      "accuracy_ci95": [
+        0.24076196728806473,
+        0.279160166277782
+      ],
+      "majority_baseline": 0.2705,
+      "p_accuracy_above_baseline": 0.8715452011963463,
+      "balanced_accuracy": 0.11803908753722764,
+      "perceived_information_bits": -0.14312182518010538,
+      "pi_ci95": [
+        -0.20027704860557274,
+        -0.08425762904530855
+      ],
+      "fit_seconds": 9.3
+    }
+  ],
+  "template_permutation_test": {
+    "perms": 100,
+    "null_pi_mean": -0.060725885444292624,
+    "null_pi_max": -0.041965253552561525,
+    "p_value": 1.0
+  },
+  "mcnemar_template_vs_mlp": {
+    "only_first_correct": 235,
+    "only_second_correct": 209,
+    "p_value": 0.23541000355580072
+  },
+  "fixed_group_check": {
+    "true_class": 3,
+    "template_rank_of_true_class": 1,
+    "shuffled_label_rank_distribution": [
+      29,
+      33,
+      16,
+      17,
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    "p_value": 0.297029702970297,
+    "note": "one secret -> one trial; p = share of shuffled-label fits ranking the true class at least as well"
+  }
+}

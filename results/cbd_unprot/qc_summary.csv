@@ -1,0 +1,3 @@
+file,group,traces_found,traces_used,samples,missing_nonfinite,missing_constant,saturated,outliers,duplicates,removed_total,kept
+sec_sample_cbd_unprotected.h5,fixed,10000,10000,587,0,0,0,4,0,4,9996
+sec_sample_cbd_unprotected.h5,random,10000,10000,587,0,0,0,2,0,2,9998

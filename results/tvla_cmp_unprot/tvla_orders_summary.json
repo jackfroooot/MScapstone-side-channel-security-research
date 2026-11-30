@@ -1,0 +1,44 @@
+{
+  "file": "sec_decompressed_comparison_unprotected.h5",
+  "traces_per_group": 10000,
+  "samples": 3667,
+  "samples_per_cycle": 10,
+  "matched_traces_per_group": 10000,
+  "threshold": 4.5,
+  "preprocessing": "raw int8 samples; 2nd order = centred square per group",
+  "first_order": {
+    "all": {
+      "max_abs_t": 90.41734042379028,
+      "argmax_sample": 326,
+      "flagged_samples": 834,
+      "flagged_cycles": 169,
+      "total_cycles": 367
+    },
+    "matched": {
+      "max_abs_t": 90.41734042379028,
+      "argmax_sample": 326,
+      "flagged_samples": 834,
+      "flagged_cycles": 169,
+      "total_cycles": 367
+    },
+    "replicated_in_both_halves": 515,
+    "max_abs_cohens_d": 1.2786942910102932
+  },
+  "second_order": {
+    "all": {
+      "max_abs_t": 178.64050129865626,
+      "argmax_sample": 326,
+      "flagged_samples": 372,
+      "flagged_cycles": 73,
+      "total_cycles": 367
+    },
+    "matched": {
+      "max_abs_t": 178.64050129865626,
+      "argmax_sample": 326,
+      "flagged_samples": 372,
+      "flagged_cycles": 73,
+      "total_cycles": 367
+    },
+    "replicated_in_both_halves": 229
+  }
+}

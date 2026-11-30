@@ -1,0 +1,41 @@
+python scripts\profiled_eval.py --file dataset\sec_sample_cbd_unprotected.h5 --target-byte 0 --out results\eval_cbd_unprot
+File: sec_sample_cbd_unprotected.h5  target byte 0
+  random group: 10,000 traces (8,000 profiling / 2,000 test); label counts [45, 304, 1059, 2198, 2745, 2226, 1108, 270, 45]
+  max SNR 1st order 0.0439 (sample 201), 2nd order 0.0603 (sample 218)
+  template: acc 0.273 (baseline 0.271), bal.acc 0.115, PI -0.0920 bits [-0.1542, -0.0342]
+  MLP:      acc 0.260, bal.acc 0.118, PI -0.1431 bits [-0.2003, -0.0843]
+  permutation test (template PI): p = 1.000   McNemar template vs MLP: 235 vs 209, p = 0.235
+  fixed group: true class 3 ranked 1/9; shuffled-label ranks [29, 33, 16, 17, 5, 0, 0, 0, 0] -> p = 0.297
+  saved: results\eval_cbd_unprot
+
+(jupyter) C:\Users\jain_\Documents\Master backup San 19dec25\Learning\MS_year2\QM640 Data Analytics Capstone\run_dir>
+(jupyter) C:\Users\jain_\Documents\Master backup San 19dec25\Learning\MS_year2\QM640 Data Analytics Capstone\run_dir>
+(jupyter) C:\Users\jain_\Documents\Master backup San 19dec25\Learning\MS_year2\QM640 Data Analytics Capstone\run_dir>python scripts\profiled_eval.py --file dataset\sec_decompressed_comparison_unprotected.h5 --target-byte 12 --out results\eval_cmp_unprot
+File: sec_decompressed_comparison_unprotected.h5  target byte 12
+  random group: 10,000 traces (8,000 profiling / 2,000 test); label counts [34, 302, 1099, 2210, 2710, 2150, 1128, 322, 45]
+  max SNR 1st order 0.0694 (sample 1821), 2nd order 0.0633 (sample 686)
+  template: acc 0.255 (baseline 0.269), bal.acc 0.127, PI -0.0576 bits [-0.1162, -0.0066]
+  MLP:      acc 0.252, bal.acc 0.111, PI -0.0438 bits [-0.0959, +0.0012]
+  permutation test (template PI): p = 1.000   McNemar template vs MLP: 146 vs 140, p = 0.768
+  fixed group: true class 3 ranked 6/9; shuffled-label ranks [4, 11, 25, 14, 18, 16, 9, 3, 0] -> p = 0.881
+  saved: results\eval_cmp_unprot
+
+(jupyter) C:\Users\jain_\Documents\Master backup San 19dec25\Learning\MS_year2\QM640 Data Analytics Capstone\run_dir>python scripts\profiled_eval.py --file dataset\sec_decoder_unprotected.h5 --target-byte 0 --out results\eval_decoder_unprot
+File: sec_decoder_unprotected.h5  target byte 0
+  random group: 10,000 traces (8,000 profiling / 2,000 test); label counts [40, 327, 1105, 2114, 2727, 2237, 1099, 314, 37]
+  max SNR 1st order 0.0665 (sample 1227), 2nd order 0.0856 (sample 2167)
+  template: acc 0.262 (baseline 0.279), bal.acc 0.110, PI -0.0527 bits [-0.1013, -0.0028]
+  MLP:      acc 0.253, bal.acc 0.108, PI -0.0395 bits [-0.0821, +0.0047]
+  permutation test (template PI): p = 1.000   McNemar template vs MLP: 163 vs 146, p = 0.363
+  fixed group: true class 6 ranked 6/9; shuffled-label ranks [16, 5, 19, 17, 22, 18, 3, 0, 0] -> p = 0.970
+  saved: results\eval_decoder_unprot
+
+(jupyter) C:\Users\jain_\Documents\Master backup San 19dec25\Learning\MS_year2\QM640 Data Analytics Capstone\run_dir>python scripts\profiled_eval.py --file dataset\ml-kem-512_unprotected.h5 --target-byte 767 --out results\eval_full_unprot_b767
+File: ml-kem-512_unprotected.h5  target byte 767
+  random group: 10,000 traces (8,000 profiling / 2,000 test); label counts [55, 379, 1372, 2562, 2908, 1943, 687, 94, 0]
+  max SNR 1st order 0.0431 (sample 27042), 2nd order 0.0447 (sample 26560)
+  template: acc 0.278 (baseline 0.280), bal.acc 0.131, PI -0.0372 bits [-0.0908, +0.0118]
+  MLP:      acc 0.258, bal.acc 0.116, PI -0.0295 bits [-0.0752, +0.0094]
+  permutation test (template PI): p = 1.000   McNemar template vs MLP: 170 vs 129, p = 0.0206
+  fixed group: true class 5 ranked 3/9; shuffled-label ranks [2, 14, 25, 42, 16, 1, 0, 0, 0] -> p = 0.416
+  saved: results\eval_full_unprot_b767

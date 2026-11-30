@@ -1,0 +1,135 @@
+python scripts\tvla_orders.py --file dataset\ml-kem-512_unprotected.h5 --out results\tvla_full_unprot
+File: ml-kem-512_unprotected.h5
+  10,000 traces per group used (file holds 10,000/10,000), 28,600 samples each
+    fixed: 157/10,000 traces (2%), 0s elapsed, ~13s left
+    fixed: 8,007/10,000 traces (80%), 22s elapsed, ~5s left
+    random: 157/10,000 traces (2%), 1s elapsed, ~37s left
+    random: 8,007/10,000 traces (80%), 25s elapsed, ~6s left
+  1st order: max|t|=17.9, flagged samples=64, cycles=41/2860, replicated=26; at 10,000: max|t|=17.9, flagged=64
+  2nd order: max|t|=5.7, flagged samples=3, cycles=3/2860, replicated=0; at 10,000: max|t|=5.7, flagged=3
+  saved: results\tvla_full_unprot
+
+python scripts\tvla_orders.py --file dataset\sec_decoder_unprotected.h5 --out results\tvla_decoder_unprot
+File: sec_decoder_unprotected.h5
+  10,000 traces per group used (file holds 10,000/10,000), 2,640 samples each
+    fixed: 2,000/10,000 traces (20%), 0s elapsed, ~1s left
+    random: 2,000/10,000 traces (20%), 1s elapsed, ~3s left
+  1st order: max|t|=33.4, flagged samples=446, cycles=116/264, replicated=228; at 10,000: max|t|=33.4, flagged=446
+  2nd order: max|t|=10.5, flagged samples=108, cycles=31/264, replicated=31; at 10,000: max|t|=10.5, flagged=108
+  saved: results\tvla_decoder_unprot
+
+python scripts\tvla_orders.py --file dataset\sec_sample_cbd_unprotected.h5 --out results\tvla_cbd_unprot
+File: sec_sample_cbd_unprotected.h5
+  10,000 traces per group used (file holds 10,000/10,000), 587 samples each
+    fixed: 10,000/10,000 traces (100%), 0s elapsed, ~0s left
+    random: 10,000/10,000 traces (100%), 0s elapsed, ~0s left
+  1st order: max|t|=17.4, flagged samples=179, cycles=39/59, replicated=80; at 10,000: max|t|=17.4, flagged=179
+  2nd order: max|t|=5.7, flagged samples=6, cycles=3/59, replicated=0; at 10,000: max|t|=5.7, flagged=6
+  saved: results\tvla_cbd_unprot
+
+python scripts\tvla_orders.py --file dataset\sec_decompressed_comparison_unprotected.h5 --out results\tvla_cmp_unprot
+File: sec_decompressed_comparison_unprotected.h5
+  10,000 traces per group used (file holds 10,000/10,000), 3,667 samples each
+    fixed: 1,000/10,000 traces (10%), 0s elapsed, ~1s left
+    random: 1,000/10,000 traces (10%), 0s elapsed, ~3s left
+  1st order: max|t|=90.4, flagged samples=834, cycles=169/367, replicated=515; at 10,000: max|t|=90.4, flagged=834
+  2nd order: max|t|=178.6, flagged samples=372, cycles=73/367, replicated=229; at 10,000: max|t|=178.6, flagged=372
+  saved: results\tvla_cmp_unprot
+
+python scripts\tvla_orders.py --file dataset\sec_sample_cbd_masked.h5 --out results\tvla_cbd_masked
+File: sec_sample_cbd_masked.h5
+  1,000,000 traces per group used (file holds 1,000,000/1,000,000), 587 samples each
+    fixed: 10,000/1,000,000 traces (1%), 0s elapsed, ~41s left
+    fixed: 510,000/1,000,000 traces (51%), 19s elapsed, ~18s left
+    random: 10,000/1,000,000 traces (1%), 0s elapsed, ~41s left
+    random: 510,000/1,000,000 traces (51%), 18s elapsed, ~17s left
+  1st order: max|t|=3.6, flagged samples=0, cycles=0/59, replicated=0; at 10,000: max|t|=3.3, flagged=0
+  2nd order: max|t|=4.0, flagged samples=0, cycles=0/59, replicated=0; at 10,000: max|t|=3.5, flagged=0
+  saved: results\tvla_cbd_masked
+
+python scripts\tvla_orders.py --file dataset\sec_decoder_masked.h5 --out results\tvla_decoder_masked
+File: sec_decoder_masked.h5
+  1,000,000 traces per group used (file holds 1,000,000/1,000,000), 2,640 samples each
+    fixed: 2,000/1,000,000 traces (0%), 0s elapsed, ~121s left
+    fixed: 102,000/1,000,000 traces (10%), 16s elapsed, ~141s left
+    fixed: 202,000/1,000,000 traces (20%), 31s elapsed, ~121s left
+    fixed: 302,000/1,000,000 traces (30%), 47s elapsed, ~108s left
+    fixed: 402,000/1,000,000 traces (40%), 63s elapsed, ~93s left
+    fixed: 502,000/1,000,000 traces (50%), 79s elapsed, ~78s left
+    fixed: 602,000/1,000,000 traces (60%), 95s elapsed, ~63s left
+    fixed: 702,000/1,000,000 traces (70%), 110s elapsed, ~47s left
+    fixed: 802,000/1,000,000 traces (80%), 130s elapsed, ~32s left
+    fixed: 902,000/1,000,000 traces (90%), 145s elapsed, ~16s left
+    random: 2,000/1,000,000 traces (0%), 1s elapsed, ~284s left
+    random: 102,000/1,000,000 traces (10%), 19s elapsed, ~164s left
+    random: 202,000/1,000,000 traces (20%), 35s elapsed, ~137s left
+    random: 302,000/1,000,000 traces (30%), 50s elapsed, ~115s left
+    random: 402,000/1,000,000 traces (40%), 68s elapsed, ~100s left
+    random: 502,000/1,000,000 traces (50%), 84s elapsed, ~84s left
+    random: 602,000/1,000,000 traces (60%), 100s elapsed, ~66s left
+    random: 702,000/1,000,000 traces (70%), 117s elapsed, ~50s left
+    random: 802,000/1,000,000 traces (80%), 132s elapsed, ~33s left
+    random: 902,000/1,000,000 traces (90%), 148s elapsed, ~16s left
+  1st order: max|t|=2.6, flagged samples=0, cycles=0/264, replicated=0; at 10,000: max|t|=2.2, flagged=0
+  2nd order: max|t|=2.8, flagged samples=0, cycles=0/264, replicated=0; at 10,000: max|t|=3.6, flagged=0
+  saved: results\tvla_decoder_masked
+
+python scripts\tvla_orders.py --file dataset\sec_decompressed_comparison_masked.h5 --out results\tvla_cmp_masked
+File: sec_decompressed_comparison_masked.h5
+  1,000,000 traces per group used (file holds 1,000,000/1,000,000), 3,667 samples each
+    fixed: 1,000/1,000,000 traces (0%), 0s elapsed, ~201s left
+    fixed: 51,000/1,000,000 traces (5%), 12s elapsed, ~228s left
+    fixed: 101,000/1,000,000 traces (10%), 22s elapsed, ~200s left
+    fixed: 151,000/1,000,000 traces (15%), 34s elapsed, ~189s left
+    fixed: 201,000/1,000,000 traces (20%), 44s elapsed, ~176s left
+    fixed: 251,000/1,000,000 traces (25%), 55s elapsed, ~163s left
+    fixed: 301,000/1,000,000 traces (30%), 65s elapsed, ~151s left
+    fixed: 351,000/1,000,000 traces (35%), 76s elapsed, ~140s left
+    fixed: 401,000/1,000,000 traces (40%), 82s elapsed, ~123s left
+    fixed: 451,000/1,000,000 traces (45%), 87s elapsed, ~105s left
+    fixed: 501,000/1,000,000 traces (50%), 91s elapsed, ~90s left
+    fixed: 551,000/1,000,000 traces (55%), 95s elapsed, ~78s left
+    fixed: 601,000/1,000,000 traces (60%), 100s elapsed, ~67s left
+    fixed: 651,000/1,000,000 traces (65%), 105s elapsed, ~56s left
+    fixed: 701,000/1,000,000 traces (70%), 110s elapsed, ~47s left
+    fixed: 751,000/1,000,000 traces (75%), 115s elapsed, ~38s left
+    fixed: 801,000/1,000,000 traces (80%), 120s elapsed, ~30s left
+    fixed: 851,000/1,000,000 traces (85%), 125s elapsed, ~22s left
+    fixed: 901,000/1,000,000 traces (90%), 130s elapsed, ~14s left
+    fixed: 951,000/1,000,000 traces (95%), 135s elapsed, ~7s left
+    random: 1,000/1,000,000 traces (0%), 0s elapsed, ~217s left
+    random: 51,000/1,000,000 traces (5%), 6s elapsed, ~106s left
+    random: 101,000/1,000,000 traces (10%), 11s elapsed, ~97s left
+    random: 151,000/1,000,000 traces (15%), 17s elapsed, ~93s left
+    random: 201,000/1,000,000 traces (20%), 22s elapsed, ~86s left
+    random: 251,000/1,000,000 traces (25%), 27s elapsed, ~81s left
+    random: 301,000/1,000,000 traces (30%), 32s elapsed, ~75s left
+    random: 351,000/1,000,000 traces (35%), 37s elapsed, ~69s left
+    random: 401,000/1,000,000 traces (40%), 42s elapsed, ~63s left
+    random: 451,000/1,000,000 traces (45%), 48s elapsed, ~58s left
+    random: 501,000/1,000,000 traces (50%), 53s elapsed, ~53s left
+    random: 551,000/1,000,000 traces (55%), 63s elapsed, ~51s left
+    random: 601,000/1,000,000 traces (60%), 74s elapsed, ~49s left
+    random: 651,000/1,000,000 traces (65%), 84s elapsed, ~45s left
+    random: 701,000/1,000,000 traces (70%), 94s elapsed, ~40s left
+    random: 751,000/1,000,000 traces (75%), 104s elapsed, ~34s left
+    random: 801,000/1,000,000 traces (80%), 113s elapsed, ~28s left
+    random: 851,000/1,000,000 traces (85%), 121s elapsed, ~21s left
+    random: 901,000/1,000,000 traces (90%), 126s elapsed, ~14s left
+    random: 951,000/1,000,000 traces (95%), 131s elapsed, ~7s left
+  1st order: max|t|=3.5, flagged samples=0, cycles=0/367, replicated=0; at 10,000: max|t|=2.7, flagged=0
+  2nd order: max|t|=2.8, flagged samples=0, cycles=0/367, replicated=0; at 10,000: max|t|=3.3, flagged=0
+  saved: results\tvla_cmp_masked
+
+python scripts\tvla_orders.py --file dataset\ml-kem-512_masked.h5 --out results\tvla_full_masked
+File: ml-kem-512_masked.h5
+  100,000 traces per group used (file holds 100,000/100,000), 41,800 samples each
+    fixed: 782/100,000 traces (1%), 2s elapsed, ~199s left
+    fixed: 39,882/100,000 traces (40%), 91s elapsed, ~137s left
+    fixed: 78,982/100,000 traces (79%), 178s elapsed, ~47s left
+    random: 782/100,000 traces (1%), 3s elapsed, ~351s left
+    random: 39,882/100,000 traces (40%), 111s elapsed, ~167s left
+    random: 78,982/100,000 traces (79%), 197s elapsed, ~52s left
+  1st order: max|t|=3.4, flagged samples=0, cycles=0/4180, replicated=0; at 10,000: max|t|=3.3, flagged=0
+  2nd order: max|t|=4.3, flagged samples=0, cycles=0/4180, replicated=0; at 10,000: max|t|=3.8, flagged=0
+  saved: results\tvla_full_masked

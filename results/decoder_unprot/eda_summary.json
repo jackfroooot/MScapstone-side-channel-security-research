@@ -1,0 +1,22 @@
+{
+  "file": "sec_decoder_unprotected.h5",
+  "tvla_threshold": 4.5,
+  "max_abs_t": 27.539030266203444,
+  "argmax_sample": 1670,
+  "flagged_points": 416,
+  "flagged_clock_cycles": 114,
+  "samples_per_cycle_assumed": 10,
+  "n_fixed_kept": 9997,
+  "n_random_kept": 10000,
+  "max_abs_d": 0.38949021644112036,
+  "random_inputs": {
+    "rows": 5000,
+    "width": 12,
+    "unique_full_inputs": 5000
+  },
+  "fixed_inputs": {
+    "rows": 12,
+    "width": 1,
+    "unique_full_inputs": 12
+  }
+}

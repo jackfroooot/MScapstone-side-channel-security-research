@@ -1,0 +1,10 @@
+# trace data (~23.6 GB) - download from Zenodo, see dataset/README.md
+*.h5
+*.hdf5
+# Python / editor
+__pycache__/
+*.pyc
+*.bak
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db

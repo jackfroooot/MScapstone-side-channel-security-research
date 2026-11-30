@@ -1,0 +1,73 @@
+File : dataset\ml-kem-512_unprotected.h5
+Size : 595.0 MB
+Computing MD5 (can take a minute for big files)...
+MD5  : 27cfc748b69b2a6b12a94ca82f002995  ->  MATCHES the Zenodo value
+
+==============================================================================
+HDF5 TREE
+==============================================================================
+  fixed/   (group)
+    inputs   shape=(10000, 2432)  dtype=uint8  size=23.2 MB  chunks=None  compression=None
+    traces   shape=(10000, 28600)  dtype=int8  size=272.8 MB  chunks=(157, 447)  compression=None
+  random/   (group)
+    inputs   shape=(10000, 2432)  dtype=uint8  size=23.2 MB  chunks=None  compression=None
+    traces   shape=(10000, 28600)  dtype=int8  size=272.8 MB  chunks=(157, 447)  compression=None
+  settings/   (group)
+    @Time scale = 0.0001
+    @Voltage scale = 0.05
+    @x offset = -7.1502497883334e-05
+    @x step = 5e-09
+    @y offset = -5.35259e-05
+    @y step = 0.00334026
+
+==============================================================================
+SETTINGS GROUP (oscilloscope / sampling info)
+==============================================================================
+  @Time scale = 0.0001
+  @Voltage scale = 0.05
+  @x offset = -7.1502497883334e-05
+  @x step = 5e-09
+  @y offset = -5.35259e-05
+  @y step = 0.00334026
+
+==============================================================================
+TRACE SETS
+==============================================================================
+--- fixed/traces ---
+  number of traces      : 10,000
+  samples per trace     : 28,600
+  dtype                 : int8
+  first 2,000 traces       : min=-35  max=36  mean=0.2261  std=5.668
+  NaN / inf values      : 0
+  flat (constant) traces: 0  (should be 0)
+  clipped samples       : 0.000% hit the dtype limits [-128, 127]  (high values = scope range too small)
+
+--- random/traces ---
+  number of traces      : 10,000
+  samples per trace     : 28,600
+  dtype                 : int8
+  first 2,000 traces       : min=-35  max=35  mean=0.2638  std=5.666
+  NaN / inf values      : 0
+  flat (constant) traces: 0  (should be 0)
+  clipped samples       : 0.000% hit the dtype limits [-128, 127]  (high values = scope range too small)
+
+==============================================================================
+INPUT BYTES
+==============================================================================
+--- fixed/inputs ---
+  shape: 10,000 traces x 2432 bytes   dtype=uint8
+  byte positions that change between traces (first 10,000 rows): 768-1599, 1632-2431
+  ML-KEM-512 byte map detected (2432 bytes). Per-field check over ALL traces:
+    secret_key  bytes 0-1631  -> 10,000 distinct values
+    ciphertext  bytes 1632-2399  -> 10,000 distinct values
+    shared_key  bytes 2400-2431  -> 10,000 distinct values
+
+--- random/inputs ---
+  shape: 10,000 traces x 2432 bytes   dtype=uint8
+  byte positions that change between traces (first 10,000 rows): 0-2431
+  ML-KEM-512 byte map detected (2432 bytes). Per-field check over ALL traces:
+    secret_key  bytes 0-1631  -> 10,000 distinct values
+    ciphertext  bytes 1632-2399  -> 10,000 distinct values
+    shared_key  bytes 2400-2431  -> 10,000 distinct values
+
+saved figure: results/out_ml-kem-512_unprotected\ml-kem-512_unprotected_overview.png

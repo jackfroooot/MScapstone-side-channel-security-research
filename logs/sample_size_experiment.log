@@ -1,0 +1,35 @@
+python scripts\sample_size_experiment.py --data dataset --out results\sample_size --reps 50
+Decoder      N=    25  detect 0.00  max|t|    3.9  false alarm 0.00
+Decoder      N=    50  detect 0.00  max|t|    3.8  false alarm 0.00
+Decoder      N=   100  detect 0.00  max|t|    4.4  false alarm 0.00
+Decoder      N=   200  detect 0.04  max|t|    5.4  false alarm 0.00
+Decoder      N=   300  detect 0.28  max|t|    6.3  false alarm 0.00
+Decoder      N=   500  detect 0.84  max|t|    7.8  false alarm 0.00
+Decoder      N=   750  detect 1.00  max|t|    9.2  false alarm 0.00
+Decoder      N=  1000  detect 1.00  max|t|   10.7  false alarm 0.00
+Decoder      N=  2000  detect 1.00  max|t|   15.1  false alarm 0.00
+Decoder      N=  5000  detect 1.00  max|t|   23.7  false alarm 0.00
+Decoder      N= 10000  detect 1.00  max|t|   33.4  false alarm nan
+CBD sampler  N=    25  detect 0.00  max|t|    3.6  false alarm 0.00
+CBD sampler  N=    50  detect 0.00  max|t|    3.5  false alarm 0.00
+CBD sampler  N=   100  detect 0.00  max|t|    3.6  false alarm 0.00
+CBD sampler  N=   200  detect 0.00  max|t|    4.1  false alarm 0.00
+CBD sampler  N=   300  detect 0.00  max|t|    4.4  false alarm 0.00
+CBD sampler  N=   500  detect 0.00  max|t|    5.1  false alarm 0.00
+CBD sampler  N=   750  detect 0.10  max|t|    6.1  false alarm 0.00
+CBD sampler  N=  1000  detect 0.34  max|t|    6.7  false alarm 0.00
+CBD sampler  N=  2000  detect 1.00  max|t|    8.6  false alarm 0.00
+CBD sampler  N=  5000  detect 1.00  max|t|   12.8  false alarm 0.00
+CBD sampler  N= 10000  detect 1.00  max|t|   17.4  false alarm nan
+Comparison   N=    25  detect 0.08  max|t|    5.3  false alarm 0.00
+Comparison   N=    50  detect 0.46  max|t|    6.9  false alarm 0.00
+Comparison   N=   100  detect 0.94  max|t|    9.3  false alarm 0.00
+Comparison   N=   200  detect 1.00  max|t|   13.1  false alarm 0.00
+Comparison   N=   300  detect 1.00  max|t|   15.8  false alarm 0.00
+Comparison   N=   500  detect 1.00  max|t|   20.6  false alarm 0.00
+Comparison   N=   750  detect 1.00  max|t|   24.6  false alarm 0.00
+Comparison   N=  1000  detect 1.00  max|t|   28.8  false alarm 0.00
+Comparison   N=  2000  detect 1.00  max|t|   40.5  false alarm 0.00
+Comparison   N=  5000  detect 1.00  max|t|   63.9  false alarm 0.00
+Comparison   N= 10000  detect 1.00  max|t|   90.4  false alarm nan
+saved results\sample_size

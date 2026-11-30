@@ -1,0 +1,44 @@
+{
+  "file": "sec_sample_cbd_unprotected.h5",
+  "traces_per_group": 10000,
+  "samples": 587,
+  "samples_per_cycle": 10,
+  "matched_traces_per_group": 10000,
+  "threshold": 4.5,
+  "preprocessing": "raw int8 samples; 2nd order = centred square per group",
+  "first_order": {
+    "all": {
+      "max_abs_t": 17.429066606403875,
+      "argmax_sample": 301,
+      "flagged_samples": 179,
+      "flagged_cycles": 39,
+      "total_cycles": 59
+    },
+    "matched": {
+      "max_abs_t": 17.429066606403875,
+      "argmax_sample": 301,
+      "flagged_samples": 179,
+      "flagged_cycles": 39,
+      "total_cycles": 59
+    },
+    "replicated_in_both_halves": 80,
+    "max_abs_cohens_d": 0.24648422374280377
+  },
+  "second_order": {
+    "all": {
+      "max_abs_t": 5.736434960724517,
+      "argmax_sample": 315,
+      "flagged_samples": 6,
+      "flagged_cycles": 3,
+      "total_cycles": 59
+    },
+    "matched": {
+      "max_abs_t": 5.736434960724517,
+      "argmax_sample": 315,
+      "flagged_samples": 6,
+      "flagged_cycles": 3,
+      "total_cycles": 59
+    },
+    "replicated_in_both_halves": 0
+  }
+}

@@ -1,0 +1,128 @@
+QM640 capstone - complete run order
+===================================
+Run every command from the repository root (the folder that holds this file).
+Put the Zenodo .h5 files in dataset\ first (see dataset\README.md).
+#Press Windows key -> Type “Miniforge Prompt”
+Setup (Miniforge Prompt):  conda activate jupyter
+                           python -m pip install -r requirements.txt
+Paths are written for Windows; on macOS/Linux use / instead of \.
+
+#   Data downloaded from https://zenodo.org/records/18681117
+
+#####################################################################
+# 1. Inspect and check the data
+#####################################################################
+python scripts\inspect_mlkem_h5.py dataset\ml-kem-512_unprotected.h5 --md5 27cfc748b69b2a6b12a94ca82f002995
+python scripts\inspect_mlkem_h5.py dataset\ml-kem-512_unprotected.h5 --tvla --max-tvla 20000 --out results\out_ml-kem-512_unprotected
+  # overview + first-order TVLA preview figures, summary.txt / summary.json
+
+ # data-quality rules (missing values, outliers, duplicates) + EDA incl. trace-energy drift
+python scripts\sca_inspect_eda.py --file dataset\sec_decoder_unprotected.h5 --out results\decoder_unprot
+  # optional, same for the other blocks:
+python scripts\sca_inspect_eda.py --file dataset\sec_sample_cbd_unprotected.h5 --out results\cbd_unprot
+python scripts\sca_inspect_eda.py --file dataset\sec_decompressed_comparison_unprotected.h5 --out results\cmp_unprot
+python scripts\sca_inspect_eda.py --file dataset\sec_decoder_masked.h5 --out results\decoder_masked
+
+ # which input byte is fixed in the fixed group and random in the random group (-> logs\check_secret_byte.log)
+python scripts\check_secret_byte.py --file dataset\ml-kem-512_unprotected.h5
+python scripts\check_secret_byte.py --file dataset\sec_decoder_unprotected.h5
+python scripts\check_secret_byte.py --file dataset\sec_sample_cbd_unprotected.h5
+python scripts\check_secret_byte.py --file dataset\sec_decompressed_comparison_unprotected.h5
+python scripts\check_secret_byte.py --file dataset\sec_sample_cbd_masked.h5
+python scripts\check_secret_byte.py --file dataset\sec_decoder_masked.h5
+python scripts\check_secret_byte.py --file dataset\ml-kem-512_masked.h5
+python scripts\check_secret_byte.py --file dataset\sec_decompressed_comparison_masked.h5
+
+#####################################################################
+# 2. RQ1 + RQ4: first- and second-order fixed-vs-random TVLA, all traces, both-halves rule
+#####################################################################
+python scripts\tvla_orders.py --file dataset\ml-kem-512_unprotected.h5 --out results\tvla_full_unprot
+python scripts\tvla_orders.py --file dataset\sec_decoder_unprotected.h5 --out results\tvla_decoder_unprot
+python scripts\tvla_orders.py --file dataset\sec_sample_cbd_unprotected.h5 --out results\tvla_cbd_unprot
+python scripts\tvla_orders.py --file dataset\sec_decompressed_comparison_unprotected.h5 --out results\tvla_cmp_unprot
+python scripts\tvla_orders.py --file dataset\sec_sample_cbd_masked.h5 --out results\tvla_cbd_masked
+python scripts\tvla_orders.py --file dataset\sec_decoder_masked.h5 --out results\tvla_decoder_masked
+python scripts\tvla_orders.py --file dataset\sec_decompressed_comparison_masked.h5 --out results\tvla_cmp_masked
+python scripts\tvla_orders.py --file dataset\ml-kem-512_masked.h5 --out results\tvla_full_masked
+  # each folder: tvla_orders_summary.json, tvla_orders.png, tvla_orders_t.npz
+  # masked files take ~2-5 min each (-> logs\tvla_orders_masked.log); --max-traces N caps traces per group
+
+#####################################################################
+# 3. RQ2 + RQ3: profiled attacks on independent trials (template vs MLP)
+#####################################################################
+ # random group (new secret per trace), 80/20 split, 40 POIs from profiling data only,
+ # accuracy CI, perceived information, permutation test, McNemar, fixed-group permutation check
+python scripts\profiled_eval.py --file dataset\sec_sample_cbd_unprotected.h5 --target-byte 0 --out results\eval_cbd_unprot
+python scripts\profiled_eval.py --file dataset\sec_decompressed_comparison_unprotected.h5 --target-byte 12 --out results\eval_cmp_unprot
+python scripts\profiled_eval.py --file dataset\sec_decoder_unprotected.h5 --target-byte 0 --out results\eval_decoder_unprot
+python scripts\profiled_eval.py --file dataset\ml-kem-512_unprotected.h5 --target-byte 767 --out results\eval_full_unprot_b767
+
+ # which label matches the hardware? (SNR vs shuffled-label null; console output)
+python scripts\label_explorer.py --file dataset\sec_sample_cbd_unprotected.h5 --labels byte_hw:0 cbd:0 cbd:1 cbd:2 cbd:3 cbd:4 cbd:5 cbd:6 cbd:7
+python scripts\label_explorer.py --file dataset\sec_decoder_unprotected.h5 --labels byte_hw:0 coef12_hw:0 coef12_hw:1 coef12_hw:2 coef12_hw:3 coef12_hw:4 coef12_hw:5 coef12_hw:6 coef12_hw:7
+python scripts\label_explorer.py --file dataset\sec_decompressed_comparison_unprotected.h5 --labels byte_hw:12 coef12_hd:0 coef12_hd:1 coef12_hd:2 coef12_hd:3
+python scripts\label_explorer.py --file dataset\sec_decompressed_comparison_unprotected.h5 --coef-offset 12 --labels coef12_hw:0 coef12_hw:1 coef12_hw:5
+
+  # summary of sections 2-3: results\FINDINGS_16Nov2026.md
+
+#####################################################################
+# 4. Post-presentation experiments (faculty feedback, 29 Nov 2026)
+#####################################################################
+ # 4a. Sample size: TVLA rule on 50 random subsets per N = 25 ... 10,000, random-vs-random
+ #     false-alarm check, max|t| vs theory (~2 min; -> logs\sample_size_experiment.log)
+python scripts\sample_size_experiment.py --data dataset --out results\sample_size --reps 50
+  # detection reaches ~95% near the predicted N (decoder 679 -> 1.00 at 750; CBD 2,487 -> 1.00 at 2,000;
+  # comparison 93 -> 0.94 at 100); 0 false alarms at every N
+
+ # 4b. MLP sweep: 7 configs x 3 seeds x 3 blocks = 64 runs + learning curve (~2 min; -> logs\mlp_sweep.log)
+python scripts\mlp_sweep.py --data dataset --out results\mlp_sweep
+  # 0/63 runs beat the majority baseline (p < .05); 0/63 have PI > 0
+  # template reproduces profiled_eval.py exactly; MLP config B seed 0 matches for decoder and
+  # comparison, CBD 0.258 vs 0.260 (scikit-learn version)
+
+ # 4c. Figures
+python scripts\make_experiment_figures.py results results\figures
+
+#####################################################################
+# 5. Figures used in the slides (written to results\figures)
+#####################################################################
+python scripts\make_slide_figures.py
+python scripts\make_concept_figures.py
+
+#####################################################################
+# 6. Later additions: large files (run locally; can take a while)
+#####################################################################
+ # max |t| as traces accumulate, 1st + 2nd order, streaming (O(T) memory)
+ # check: on sec_decoder_unprotected.h5 it reproduces the study (|t| 33.4 / 10.5 at 10k)
+python scripts\large_files_tvla_trajectory.py --file dataset\sec_decoder_masked.h5 --out results\trajectory_decoder_masked
+python scripts\large_files_tvla_trajectory.py --file dataset\sec_sample_cbd_masked.h5 --out results\trajectory_cbd_masked
+python scripts\large_files_tvla_trajectory.py --file dataset\sec_decompressed_comparison_masked.h5 --out results\trajectory_cmp_masked
+python scripts\large_files_tvla_trajectory.py --file dataset\ml-kem-512_masked.h5 --out results\trajectory_full_masked
+python scripts\large_files_tvla_trajectory.py --file dataset\ml-kem-512_unprotected.h5 --out results\trajectory_full_unprot
+ # full-design versions of 4a and 4b (needs ~2.5-5 GB RAM)
+python scripts\sample_size_experiment.py --data dataset --out results\sample_size_full --files "Full design=ml-kem-512_unprotected.h5"
+python scripts\mlp_sweep.py --data dataset --out results\mlp_sweep_full --files "Full design=ml-kem-512_unprotected.h5:767"
+ # optional: profiled attack on a masked file with more profiling traces
+python scripts\profiled_eval.py --file dataset\sec_sample_cbd_masked.h5 --target-byte 0 --n-random 200000 --out results\eval_cbd_masked
+
+#####################################################################
+# Legacy (superseded, kept for transparency - see results\legacy_first_pipeline\README.md)
+#####################################################################
+ # attacked the TVLA fixed group: one fixed secret per file = one trial; not valid evidence
+python scripts\legacy\sca_attacks.py --file dataset\sec_decoder_unprotected.h5 --target-byte 0 --out results\legacy_first_pipeline\decoder_attack --poi 40
+  # (same pattern for the other files; outputs in results\legacy_first_pipeline\, log in logs\sca_attacks.log)
+
+
+#####################################################################
+# GIT check-in
+#####################################################################
+cd "C:\Users\jain_\Documents\Master backup San 19dec25\Learning\MS_year2\QM640 Data Analytics Capstone\run_dir"
+git init
+git remote add origin https://github.com/jackfroooot/MScapstone-side-channel-security-research.git
+git fetch origin
+git reset origin/main     # points at GitHub's history and keeps all your local files
+git add -A
+git status                # check: no .h5 files listed
+git commit -m "Capstone analysis: TVLA, profiled attacks, sample-size and MLP experiments"
+git branch -M main
+git push -u origin main

@@ -1,0 +1,257 @@
+{
+  "Decoder": {
+    "d_max": 0.47178977727890015,
+    "n_pred_single_test": 340.0,
+    "n_pred_both_halves": 679.0,
+    "reps": 50,
+    "rows": [
+      {
+        "N": 25,
+        "detection_rate": 0.0,
+        "mean_max_t": 3.8755610752105714,
+        "false_alarm_rate": 0.0,
+        "theory_max_t": 1.6680287540420062
+      },
+      {
+        "N": 50,
+        "detection_rate": 0.0,
+        "mean_max_t": 3.8277715110778807,
+        "false_alarm_rate": 0.0,
+        "theory_max_t": 2.3589488863945007
+      },
+      {
+        "N": 100,
+        "detection_rate": 0.0,
+        "mean_max_t": 4.354741497039795,
+        "false_alarm_rate": 0.0,
+        "theory_max_t": 3.3360575080840125
+      },
+      {
+        "N": 200,
+        "detection_rate": 0.04,
+        "mean_max_t": 5.401592192649841,
+        "false_alarm_rate": 0.0,
+        "theory_max_t": 4.7178977727890015
+      },
+      {
+        "N": 300,
+        "detection_rate": 0.28,
+        "mean_max_t": 6.254581289291382,
+        "false_alarm_rate": 0.0,
+        "theory_max_t": 5.77822110097313
+      },
+      {
+        "N": 500,
+        "detection_rate": 0.84,
+        "mean_max_t": 7.806921730041504,
+        "false_alarm_rate": 0.0,
+        "theory_max_t": 7.459651364924405
+      },
+      {
+        "N": 750,
+        "detection_rate": 1.0,
+        "mean_max_t": 9.176705493927003,
+        "false_alarm_rate": 0.0,
+        "theory_max_t": 9.136169751560432
+      },
+      {
+        "N": 1000,
+        "detection_rate": 1.0,
+        "mean_max_t": 10.674307556152344,
+        "false_alarm_rate": 0.0,
+        "theory_max_t": 10.549540130851065
+      },
+      {
+        "N": 2000,
+        "detection_rate": 1.0,
+        "mean_max_t": 15.072296257019042,
+        "false_alarm_rate": 0.0,
+        "theory_max_t": 14.91930272984881
+      },
+      {
+        "N": 5000,
+        "detection_rate": 1.0,
+        "mean_max_t": 23.708578796386718,
+        "false_alarm_rate": 0.0,
+        "theory_max_t": 23.589488863945007
+      },
+      {
+        "N": 10000,
+        "detection_rate": 1.0,
+        "mean_max_t": 33.360575103759764,
+        "false_alarm_rate": null,
+        "theory_max_t": 33.36057508084013
+      }
+    ]
+  },
+  "CBD sampler": {
+    "d_max": 0.24648284912109375,
+    "n_pred_single_test": 1244.0,
+    "n_pred_both_halves": 2487.0,
+    "reps": 50,
+    "rows": [
+      {
+        "N": 25,
+        "detection_rate": 0.0,
+        "mean_max_t": 3.5930242395401,
+        "false_alarm_rate": 0.0,
+        "theory_max_t": 0.8714484702985302
+      },
+      {
+        "N": 50,
+        "detection_rate": 0.0,
+        "mean_max_t": 3.527424373626709,
+        "false_alarm_rate": 0.0,
+        "theory_max_t": 1.2324142456054688
+      },
+      {
+        "N": 100,
+        "detection_rate": 0.0,
+        "mean_max_t": 3.6337240076065065,
+        "false_alarm_rate": 0.0,
+        "theory_max_t": 1.7428969405970605
+      },
+      {
+        "N": 200,
+        "detection_rate": 0.0,
+        "mean_max_t": 4.061026525497437,
+        "false_alarm_rate": 0.0,
+        "theory_max_t": 2.4648284912109375
+      },
+      {
+        "N": 300,
+        "detection_rate": 0.0,
+        "mean_max_t": 4.442560434341431,
+        "false_alarm_rate": 0.0,
+        "theory_max_t": 3.018786053470464
+      },
+      {
+        "N": 500,
+        "detection_rate": 0.0,
+        "mean_max_t": 5.132246522903443,
+        "false_alarm_rate": 0.0,
+        "theory_max_t": 3.89723603695144
+      },
+      {
+        "N": 750,
+        "detection_rate": 0.1,
+        "mean_max_t": 6.0783717060089115,
+        "false_alarm_rate": 0.0,
+        "theory_max_t": 4.773119848858758
+      },
+      {
+        "N": 1000,
+        "detection_rate": 0.34,
+        "mean_max_t": 6.691677093505859,
+        "false_alarm_rate": 0.0,
+        "theory_max_t": 5.511524059225899
+      },
+      {
+        "N": 2000,
+        "detection_rate": 1.0,
+        "mean_max_t": 8.595263385772705,
+        "false_alarm_rate": 0.0,
+        "theory_max_t": 7.79447207390288
+      },
+      {
+        "N": 5000,
+        "detection_rate": 1.0,
+        "mean_max_t": 12.764727573394776,
+        "false_alarm_rate": 0.0,
+        "theory_max_t": 12.324142456054688
+      },
+      {
+        "N": 10000,
+        "detection_rate": 1.0,
+        "mean_max_t": 17.428969192504884,
+        "false_alarm_rate": null,
+        "theory_max_t": 17.428969405970605
+      }
+    ]
+  },
+  "Comparison": {
+    "d_max": 1.2786788940429688,
+    "n_pred_single_test": 47.0,
+    "n_pred_both_halves": 93.0,
+    "reps": 50,
+    "rows": [
+      {
+        "N": 25,
+        "detection_rate": 0.08,
+        "mean_max_t": 5.276716852188111,
+        "false_alarm_rate": 0.0,
+        "theory_max_t": 4.520812584689491
+      },
+      {
+        "N": 50,
+        "detection_rate": 0.46,
+        "mean_max_t": 6.94611930847168,
+        "false_alarm_rate": 0.0,
+        "theory_max_t": 6.393394470214844
+      },
+      {
+        "N": 100,
+        "detection_rate": 0.94,
+        "mean_max_t": 9.271261339187623,
+        "false_alarm_rate": 0.0,
+        "theory_max_t": 9.041625169378982
+      },
+      {
+        "N": 200,
+        "detection_rate": 1.0,
+        "mean_max_t": 13.057807731628419,
+        "false_alarm_rate": 0.0,
+        "theory_max_t": 12.786788940429688
+      },
+      {
+        "N": 300,
+        "detection_rate": 1.0,
+        "mean_max_t": 15.786830444335937,
+        "false_alarm_rate": 0.0,
+        "theory_max_t": 15.66055417635795
+      },
+      {
+        "N": 500,
+        "detection_rate": 1.0,
+        "mean_max_t": 20.607768783569338,
+        "false_alarm_rate": 0.0,
+        "theory_max_t": 20.21768850580445
+      },
+      {
+        "N": 750,
+        "detection_rate": 1.0,
+        "mean_max_t": 24.64177864074707,
+        "false_alarm_rate": 0.0,
+        "theory_max_t": 24.76151030887668
+      },
+      {
+        "N": 1000,
+        "detection_rate": 1.0,
+        "mean_max_t": 28.777859954833986,
+        "false_alarm_rate": 0.0,
+        "theory_max_t": 28.59212928474329
+      },
+      {
+        "N": 2000,
+        "detection_rate": 1.0,
+        "mean_max_t": 40.48499885559082,
+        "false_alarm_rate": 0.0,
+        "theory_max_t": 40.4353770116089
+      },
+      {
+        "N": 5000,
+        "detection_rate": 1.0,
+        "mean_max_t": 63.9306999206543,
+        "false_alarm_rate": 0.0,
+        "theory_max_t": 63.93394470214844
+      },
+      {
+        "N": 10000,
+        "detection_rate": 1.0,
+        "mean_max_t": 90.41624710083008,
+        "false_alarm_rate": null,
+        "theory_max_t": 90.41625169378982
+      }
+    ]
+  }
+}

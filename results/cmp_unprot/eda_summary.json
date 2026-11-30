@@ -1,0 +1,22 @@
+{
+  "file": "sec_decompressed_comparison_unprotected.h5",
+  "tvla_threshold": 4.5,
+  "max_abs_t": 91.12754222573749,
+  "argmax_sample": 326,
+  "flagged_points": 1174,
+  "flagged_clock_cycles": 268,
+  "samples_per_cycle_assumed": 10,
+  "n_fixed_kept": 10000,
+  "n_random_kept": 10000,
+  "max_abs_d": 1.2887380612136485,
+  "random_inputs": {
+    "rows": 5000,
+    "width": 24,
+    "unique_full_inputs": 5000
+  },
+  "fixed_inputs": {
+    "rows": 24,
+    "width": 1,
+    "unique_full_inputs": 23
+  }
+}

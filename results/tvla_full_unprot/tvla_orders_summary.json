@@ -1,0 +1,44 @@
+{
+  "file": "ml-kem-512_unprotected.h5",
+  "traces_per_group": 10000,
+  "samples": 28600,
+  "samples_per_cycle": 10,
+  "matched_traces_per_group": 10000,
+  "threshold": 4.5,
+  "preprocessing": "raw int8 samples; 2nd order = centred square per group",
+  "first_order": {
+    "all": {
+      "max_abs_t": 17.905473744304274,
+      "argmax_sample": 1998,
+      "flagged_samples": 64,
+      "flagged_cycles": 41,
+      "total_cycles": 2860
+    },
+    "matched": {
+      "max_abs_t": 17.905473744304274,
+      "argmax_sample": 1998,
+      "flagged_samples": 64,
+      "flagged_cycles": 41,
+      "total_cycles": 2860
+    },
+    "replicated_in_both_halves": 26,
+    "max_abs_cohens_d": 0.25322163809910464
+  },
+  "second_order": {
+    "all": {
+      "max_abs_t": 5.74234333203039,
+      "argmax_sample": 1997,
+      "flagged_samples": 3,
+      "flagged_cycles": 3,
+      "total_cycles": 2860
+    },
+    "matched": {
+      "max_abs_t": 5.74234333203039,
+      "argmax_sample": 1997,
+      "flagged_samples": 3,
+      "flagged_cycles": 3,
+      "total_cycles": 2860
+    },
+    "replicated_in_both_halves": 0
+  }
+}

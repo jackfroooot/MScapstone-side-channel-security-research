@@ -1,0 +1,4 @@
+fixed/input  shape=(12,)  dtype=uint8
+fixed/traces  shape=(10000, 2640)  dtype=int8
+random/inputs  shape=(10000, 12)  dtype=uint8
+random/traces  shape=(10000, 2640)  dtype=int8

@@ -1,0 +1,44 @@
+{
+  "file": "sec_decoder_unprotected.h5",
+  "traces_per_group": 10000,
+  "samples": 2640,
+  "samples_per_cycle": 10,
+  "matched_traces_per_group": 10000,
+  "threshold": 4.5,
+  "preprocessing": "raw int8 samples; 2nd order = centred square per group",
+  "first_order": {
+    "all": {
+      "max_abs_t": 33.360570709795766,
+      "argmax_sample": 1670,
+      "flagged_samples": 446,
+      "flagged_cycles": 116,
+      "total_cycles": 264
+    },
+    "matched": {
+      "max_abs_t": 33.360570709795766,
+      "argmax_sample": 1670,
+      "flagged_samples": 446,
+      "flagged_cycles": 116,
+      "total_cycles": 264
+    },
+    "replicated_in_both_halves": 228,
+    "max_abs_cohens_d": 0.47178971546299797
+  },
+  "second_order": {
+    "all": {
+      "max_abs_t": 10.473056201784477,
+      "argmax_sample": 1609,
+      "flagged_samples": 108,
+      "flagged_cycles": 31,
+      "total_cycles": 264
+    },
+    "matched": {
+      "max_abs_t": 10.473056201784477,
+      "argmax_sample": 1609,
+      "flagged_samples": 108,
+      "flagged_cycles": 31,
+      "total_cycles": 264
+    },
+    "replicated_in_both_halves": 31
+  }
+}

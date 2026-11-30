@@ -1,0 +1,112 @@
+{
+  "file": "ml-kem-512_unprotected.h5",
+  "file_bytes": 623944392,
+  "md5": "27cfc748b69b2a6b12a94ca82f002995",
+  "md5_ok": true,
+  "datasets": {
+    "fixed/inputs": {
+      "shape": [
+        10000,
+        2432
+      ],
+      "dtype": "uint8",
+      "bytes": 24320000,
+      "chunks": null,
+      "compression": null
+    },
+    "fixed/traces": {
+      "shape": [
+        10000,
+        28600
+      ],
+      "dtype": "int8",
+      "bytes": 286000000,
+      "chunks": [
+        157,
+        447
+      ],
+      "compression": null
+    },
+    "random/inputs": {
+      "shape": [
+        10000,
+        2432
+      ],
+      "dtype": "uint8",
+      "bytes": 24320000,
+      "chunks": null,
+      "compression": null
+    },
+    "random/traces": {
+      "shape": [
+        10000,
+        28600
+      ],
+      "dtype": "int8",
+      "bytes": 286000000,
+      "chunks": [
+        157,
+        447
+      ],
+      "compression": null
+    }
+  },
+  "settings": {
+    "@Time scale": 0.0001,
+    "@Voltage scale": 0.05,
+    "@x offset": -7.1502497883334e-05,
+    "@x step": 5e-09,
+    "@y offset": -5.35259e-05,
+    "@y step": 0.00334026
+  },
+  "fixed": {
+    "n_traces": 10000,
+    "samples_per_trace": 28600,
+    "dtype": "int8",
+    "preview_min": -35.0,
+    "preview_max": 36.0,
+    "preview_mean": 0.22609678321678323,
+    "preview_std": 5.6675005467504125,
+    "input_width": 2432,
+    "varying_bytes": "768-1599, 1632-2431",
+    "fields": {
+      "secret_key": {
+        "bytes": "0-1631",
+        "distinct_values": 10000
+      },
+      "ciphertext": {
+        "bytes": "1632-2399",
+        "distinct_values": 10000
+      },
+      "shared_key": {
+        "bytes": "2400-2431",
+        "distinct_values": 10000
+      }
+    }
+  },
+  "random": {
+    "n_traces": 10000,
+    "samples_per_trace": 28600,
+    "dtype": "int8",
+    "preview_min": -35.0,
+    "preview_max": 35.0,
+    "preview_mean": 0.2637570979020979,
+    "preview_std": 5.666121364670932,
+    "input_width": 2432,
+    "varying_bytes": "0-2431",
+    "fields": {
+      "secret_key": {
+        "bytes": "0-1631",
+        "distinct_values": 10000
+      },
+      "ciphertext": {
+        "bytes": "1632-2399",
+        "distinct_values": 10000
+      },
+      "shared_key": {
+        "bytes": "2400-2431",
+        "distinct_values": 10000
+      }
+    }
+  }
+}

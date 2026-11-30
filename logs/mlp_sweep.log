@@ -1,0 +1,83 @@
+python scripts\mlp_sweep.py --data dataset --out results\mlp_sweep
+
+Decoder (byte 0): template acc 0.262 base 0.279 PI -0.053
+  A (64)                 seed 0: acc 0.255  PI -0.067 [-0.118,-0.024]  ep  27  McN p 0.491
+  A (64)                 seed 1: acc 0.253  PI -0.099 [-0.143,-0.056]  ep  14  McN p 0.450
+  A (64)                 seed 2: acc 0.260  PI -0.063 [-0.114,-0.019]  ep  29  McN p 0.915
+  B (128,64) baseline    seed 0: acc 0.253  PI -0.040 [-0.083,+0.002]  ep  15  McN p 0.363
+  B (128,64) baseline    seed 1: acc 0.268  PI -0.044 [-0.087,-0.003]  ep  13  McN p 0.524
+  B (128,64) baseline    seed 2: acc 0.233  PI -0.208 [-0.271,-0.153]  ep  34  McN p 0.014
+  C (256,128)            seed 0: acc 0.265  PI -0.040 [-0.082,-0.003]  ep  12  McN p 0.780
+  C (256,128)            seed 1: acc 0.258  PI -0.060 [-0.116,-0.014]  ep  18  McN p 0.696
+  C (256,128)            seed 2: acc 0.267  PI -0.044 [-0.096,+0.001]  ep  16  McN p 0.541
+  D (512,256,128)        seed 0: acc 0.280  PI -0.013 [-0.061,+0.029]  ep  12  McN p 0.015
+  D (512,256,128)        seed 1: acc 0.277  PI -0.017 [-0.069,+0.023]  ep  12  McN p 0.037
+  D (512,256,128)        seed 2: acc 0.237  PI -0.030 [-0.070,+0.005]  ep  12  McN p 0.012
+  E (128,64) L2=1e-2     seed 0: acc 0.251  PI -0.039 [-0.082,+0.003]  ep  15  McN p 0.233
+  E (128,64) L2=1e-2     seed 1: acc 0.265  PI -0.043 [-0.087,-0.003]  ep  13  McN p 0.728
+  E (128,64) L2=1e-2     seed 2: acc 0.239  PI -0.136 [-0.196,-0.087]  ep  29  McN p 0.056
+  F (128,64) tanh        seed 0: acc 0.243  PI -0.057 [-0.103,-0.017]  ep  13  McN p 0.038
+  F (128,64) tanh        seed 1: acc 0.266  PI -0.036 [-0.081,+0.005]  ep  14  McN p 0.642
+  F (128,64) tanh        seed 2: acc 0.244  PI -0.046 [-0.091,-0.005]  ep  14  McN p 0.086
+  G (256,128) lr=1e-4    seed 0: acc 0.264  PI -0.062 [-0.104,-0.025]  ep  15  McN p 0.836
+  G (256,128) lr=1e-4    seed 1: acc 0.259  PI -0.051 [-0.091,-0.016]  ep  15  McN p 0.848
+  G (256,128) lr=1e-4    seed 2: acc 0.270  PI -0.156 [-0.193,-0.123]  ep  13  McN p 0.500
+  learning curve n=1000: Template PI -0.251, MLP B (128,64) PI -0.190, MLP D (512,256,128) PI -0.080
+  learning curve n=2000: Template PI -0.150, MLP B (128,64) PI -0.313, MLP D (512,256,128) PI -0.073
+  learning curve n=4000: Template PI -0.093, MLP B (128,64) PI -0.151, MLP D (512,256,128) PI -0.222
+  learning curve n=8000: Template PI -0.053, MLP B (128,64) PI -0.040, MLP D (512,256,128) PI -0.021
+
+CBD sampler (byte 0): template acc 0.273 base 0.271 PI -0.092
+  A (64)                 seed 0: acc 0.257  PI -0.097 [-0.145,-0.047]  ep  30  McN p 0.102
+  A (64)                 seed 1: acc 0.258  PI -0.100 [-0.149,-0.057]  ep  15  McN p 0.178
+  A (64)                 seed 2: acc 0.253  PI -0.098 [-0.148,-0.047]  ep  24  McN p 0.068
+  B (128,64) baseline    seed 0: acc 0.258  PI -0.090 [-0.137,-0.041]  ep  23  McN p 0.180
+  B (128,64) baseline    seed 1: acc 0.253  PI -0.244 [-0.300,-0.185]  ep  33  McN p 0.085
+  B (128,64) baseline    seed 2: acc 0.229  PI -0.141 [-0.189,-0.091]  ep  24  McN p 0.000
+  C (256,128)            seed 0: acc 0.263  PI -0.054 [-0.099,-0.008]  ep  12  McN p 0.343
+  C (256,128)            seed 1: acc 0.267  PI -0.059 [-0.105,-0.016]  ep  12  McN p 0.458
+  C (256,128)            seed 2: acc 0.255  PI -0.078 [-0.128,-0.035]  ep  12  McN p 0.038
+  D (512,256,128)        seed 0: acc 0.260  PI -0.052 [-0.091,-0.013]  ep  12  McN p 0.170
+  D (512,256,128)        seed 1: acc 0.259  PI -0.050 [-0.094,-0.005]  ep  12  McN p 0.063
+  D (512,256,128)        seed 2: acc 0.265  PI -0.048 [-0.091,-0.005]  ep  12  McN p 0.241
+  E (128,64) L2=1e-2     seed 0: acc 0.258  PI -0.090 [-0.137,-0.041]  ep  23  McN p 0.159
+  E (128,64) L2=1e-2     seed 1: acc 0.253  PI -0.217 [-0.274,-0.159]  ep  31  McN p 0.090
+  E (128,64) L2=1e-2     seed 2: acc 0.244  PI -0.077 [-0.119,-0.029]  ep  17  McN p 0.002
+  F (128,64) tanh        seed 0: acc 0.279  PI -0.049 [-0.095,-0.002]  ep  16  McN p 0.409
+  F (128,64) tanh        seed 1: acc 0.258  PI -0.079 [-0.128,-0.026]  ep  21  McN p 0.082
+  F (128,64) tanh        seed 2: acc 0.241  PI -0.063 [-0.105,-0.022]  ep  13  McN p 0.001
+  G (256,128) lr=1e-4    seed 0: acc 0.267  PI -0.051 [-0.092,-0.006]  ep  22  McN p 0.535
+  G (256,128) lr=1e-4    seed 1: acc 0.248  PI -0.082 [-0.123,-0.044]  ep  15  McN p 0.023
+  G (256,128) lr=1e-4    seed 2: acc 0.247  PI -0.066 [-0.111,-0.022]  ep  38  McN p 0.006
+  learning curve n=1000: Template PI -0.346, MLP B (128,64) PI -0.117, MLP D (512,256,128) PI -0.112
+  learning curve n=2000: Template PI -0.309, MLP B (128,64) PI -0.080, MLP D (512,256,128) PI -1.203
+  learning curve n=4000: Template PI -0.149, MLP B (128,64) PI -0.076, MLP D (512,256,128) PI -0.114
+  learning curve n=8000: Template PI -0.092, MLP B (128,64) PI -0.080, MLP D (512,256,128) PI -0.048
+
+Comparison (byte 12): template acc 0.255 base 0.269 PI -0.058
+  A (64)                 seed 0: acc 0.240  PI -0.072 [-0.128,-0.027]  ep  17  McN p 0.156
+  A (64)                 seed 1: acc 0.245  PI -0.062 [-0.112,-0.022]  ep  24  McN p 0.339
+  A (64)                 seed 2: acc 0.237  PI -0.073 [-0.123,-0.030]  ep  24  McN p 0.088
+  B (128,64) baseline    seed 0: acc 0.252  PI -0.044 [-0.094,-0.001]  ep  18  McN p 0.768
+  B (128,64) baseline    seed 1: acc 0.246  PI -0.161 [-0.219,-0.111]  ep  29  McN p 0.402
+  B (128,64) baseline    seed 2: acc 0.255  PI -0.044 [-0.094,-0.002]  ep  16  McN p 1.000
+  C (256,128)            seed 0: acc 0.248  PI -0.083 [-0.136,-0.040]  ep  17  McN p 0.511
+  C (256,128)            seed 1: acc 0.261  PI -0.048 [-0.102,-0.005]  ep  14  McN p 0.468
+  C (256,128)            seed 2: acc 0.242  PI -0.094 [-0.151,-0.041]  ep  20  McN p 0.243
+  D (512,256,128)        seed 0: acc 0.257  PI -0.042 [-0.087,-0.005]  ep  13  McN p 0.802
+  D (512,256,128)        seed 1: acc 0.255  PI -0.137 [-0.193,-0.089]  ep  17  McN p 1.000
+  D (512,256,128)        seed 2: acc 0.245  PI -0.044 [-0.093,-0.003]  ep  14  McN p 0.357
+  E (128,64) L2=1e-2     seed 0: acc 0.255  PI -0.064 [-0.107,-0.024]  ep  12  McN p 1.000
+  E (128,64) L2=1e-2     seed 1: acc 0.247  PI -0.159 [-0.218,-0.109]  ep  29  McN p 0.466
+  E (128,64) L2=1e-2     seed 2: acc 0.255  PI -0.045 [-0.094,-0.003]  ep  16  McN p 1.000
+  F (128,64) tanh        seed 0: acc 0.235  PI -0.049 [-0.100,-0.003]  ep  25  McN p 0.056
+  F (128,64) tanh        seed 1: acc 0.260  PI -0.048 [-0.096,-0.008]  ep  17  McN p 0.499
+  F (128,64) tanh        seed 2: acc 0.256  PI -0.054 [-0.107,-0.009]  ep  25  McN p 0.906
+  G (256,128) lr=1e-4    seed 0: acc 0.245  PI -0.042 [-0.091,-0.004]  ep  28  McN p 0.320
+  G (256,128) lr=1e-4    seed 1: acc 0.255  PI -0.036 [-0.088,+0.004]  ep  28  McN p 1.000
+  G (256,128) lr=1e-4    seed 2: acc 0.255  PI -0.097 [-0.139,-0.061]  ep  14  McN p 1.000
+  learning curve n=1000: Template PI -0.425, MLP B (128,64) PI -0.314, MLP D (512,256,128) PI -1.766
+  learning curve n=2000: Template PI -0.210, MLP B (128,64) PI -0.186, MLP D (512,256,128) PI -0.325
+  learning curve n=4000: Template PI -0.107, MLP B (128,64) PI -0.175, MLP D (512,256,128) PI -0.099
+  learning curve n=8000: Template PI -0.058, MLP B (128,64) PI -0.036, MLP D (512,256,128) PI -0.016
+saved results\mlp_sweep
